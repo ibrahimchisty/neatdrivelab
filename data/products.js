@@ -1,0 +1,198 @@
+/**
+ * NeatDriveLab — Curated Car Interior Catalog & Editorial Guides Metadata
+ *
+ * HOW TO ADD A REAL PRODUCT (link.amazon URL):
+ * 1. Open your Amazon.com SiteStripe bar and copy the exact Text link (link.amazon / amzn.to).
+ * 2. Replace the starter search link in `amazonUrl` below — our app NEVER modifies link.amazon or amzn.to links.
+ * 3. Keep `budgetLabel` as "Check live price" (do NOT hardcode exact dollar prices).
+ *
+ * NOTE: Starter entries below use clean Amazon.com category search links until
+ * individual SiteStripe product URLs are added. No ratings, reviews, or exact prices are claimed.
+ */
+window.PRODUCTS = [
+  {
+    id: "collapsible-trunk-organizer",
+    title: "Collapsible 3-Compartment SUV Trunk Organizer",
+    category: "Trunk & Cargo",
+    budgetTier: "25-50",
+    budgetLabel: "Check live price",
+    bestFor: "SUV cargo bays, hatchbacks & weekly grocery runs",
+    whyPicked:
+      "Structured multi-compartment Oxford fabric dividers prevent grocery bags, emergency blankets, and washer fluid from sliding across slick cargo mats during turns and sudden stops.",
+    features: [
+      "Fold-flat accordion design stows cleanly when hauling large items",
+      "Removable dividers adjust compartments for groceries or travel totes",
+      "Look for non-slip bottom strips or tie-down anchor straps"
+    ],
+    image: "assets/prod-trunk-organizer.jpg",
+    imageAlt: "Matte charcoal collapsible three-compartment trunk organizer holding a folded sage blanket, canvas tote bags, water bottle, and umbrella inside an open SUV cargo bay",
+    amazonUrl: "https://www.amazon.com/s?k=collapsible+3+compartment+trunk+organizer+suv",
+    guides: ["suv-trunk-organization-guide"]
+  },
+  {
+    id: "leakproof-car-trash-can",
+    title: "Leakproof Lidded Car Trash Can (Strap-Mount)",
+    category: "Trunk & Cargo",
+    budgetTier: "under-25",
+    budgetLabel: "Check live price",
+    bestFor: "Daily commuters, road-trip families & rear center consoles",
+    whyPicked:
+      "Keeps coffee cups, snack wrappers, and damp wipes sealed off the floor mat so cabin clutter never rolls near doors or footwells.",
+    features: [
+      "Waterproof interior liner wipes clean or pairs with small disposable bags",
+      "Soft-close flip lid keeps wrappers out of sight and helps contain odors",
+      "Adjustable strap anchors behind the center console or headrest post"
+    ],
+    image: "assets/prod-car-trash-can.jpg",
+    imageAlt: "Compact matte charcoal waterproof car trash bin with flip lid strapped behind a tan leather SUV center console",
+    amazonUrl: "https://www.amazon.com/s?k=leakproof+car+trash+can+with+lid+strap",
+    guides: ["suv-trunk-organization-guide"]
+  },
+  {
+    id: "seat-gap-filler-organizer",
+    title: "Slim Leatherette Car Seat-Gap Filler (Console Side)",
+    category: "Front Console",
+    budgetTier: "under-25",
+    budgetLabel: "Check live price",
+    bestFor: "Sedans, crossovers & daily commuters dropping keys or cards",
+    whyPicked:
+      "Seals the narrow crevice between front seat cushions and the center console while adding a shallow drop-in pocket for parking cards, sunglasses, or a key fob.",
+    features: [
+      "Slides snugly beside the seatbelt buckle without blocking adjustment controls",
+      "Helps stop coins, earbuds, and phones from falling into seat rails",
+      "Measure gap width (typically 0.75–2 in.) before choosing rigid vs. soft foam"
+    ],
+    image: "assets/prod-seat-gap-filler.jpg",
+    imageAlt: "Matte black stitched seat-gap filler organizer tucked neatly between a tan leather front seat and charcoal center console holding sunglasses, wallet, and key fob",
+    amazonUrl: "https://www.amazon.com/s?k=car+seat+gap+filler+organizer+pair",
+    guides: ["front-console-gap-filler-guide"]
+  },
+  {
+    id: "center-console-organizer-tray",
+    title: "Vehicle-Specific Center Console Armrest Tray",
+    category: "Front Console",
+    budgetTier: "under-25",
+    budgetLabel: "Check live price",
+    bestFor: "Deep armrest bins that swallow cables, sunglasses & lip balm",
+    whyPicked:
+      "Turns one deep, dark armrest pit into two usable levels — keeping everyday sunglasses, a coiled USB-C cable, and key fobs easy to reach without digging.",
+    features: [
+      "Check exact vehicle year, make, model & trim before ordering",
+      "Felt or silicone liners stop keys and coins from rattling on rough roads",
+      "Lifts out easily to access larger storage underneath"
+    ],
+    image: "assets/prod-console-tray.jpg",
+    imageAlt: "Open SUV tan leather armrest revealing a fitted matte charcoal center console organizer tray holding tortoise sunglasses, braided cable, key fob, and lip balm",
+    amazonUrl: "https://www.amazon.com/s?k=center+console+organizer+tray+insert",
+    guides: ["front-console-gap-filler-guide"]
+  },
+  {
+    id: "felt-backseat-organizer",
+    title: "Structured Felt & Canvas Backseat Organizer",
+    category: "Backseat & Kids",
+    budgetTier: "under-25",
+    budgetLabel: "Check live price",
+    bestFor: "Family road trips, rear-seat passengers & seatback protection",
+    whyPicked:
+      "Replaces scattered floor bags with calm, flat pockets tucked behind the front seats — keeping water bottles, travel notebooks, wipes, and tablet sleeves off the rear bench.",
+    features: [
+      "Dual headrest and lower-seat straps reduce swaying during turns",
+      "Wipeable or tightly woven felt material resists scuff marks from shoes",
+      "Check front seat-back contour and built-in screen ports before fitting"
+    ],
+    image: "assets/prod-backseat-organizer.jpg",
+    imageAlt: "Minimalist matte charcoal felt backseat organizer hanging behind a cognac tan leather SUV seat holding a stainless bottle, notebook, rolled blanket, and tablet sleeve",
+    amazonUrl: "https://www.amazon.com/s?k=car+backseat+organizer+felt+kick+mat",
+    guides: ["suv-trunk-organization-guide"]
+  },
+  {
+    id: "headrest-bag-hooks",
+    title: "Brushed Metal Headrest Purse & Tote Hooks (Pair)",
+    category: "Backseat & Kids",
+    budgetTier: "under-25",
+    budgetLabel: "Check live price",
+    bestFor: "Tote bags, takeout orders, umbrellas & commuter backpacks",
+    whyPicked:
+      "Clips onto removable headrest posts in seconds without tools — lifting grocery totes and purses off dusty floor mats and keeping handles upright.",
+    features: [
+      "Verify your vehicle has standard exposed round headrest posts",
+      "Low-profile anodized aluminum or coated steel blends into modern interiors",
+      "Best for lightweight daily bags; stow heavy gear on the cargo floor"
+    ],
+    image: "assets/prod-headrest-hooks.jpg",
+    imageAlt: "Brushed muted copper and matte black headrest hook mounted on a tan leather front seat post holding a cream woven canvas tote bag",
+    amazonUrl: "https://www.amazon.com/s?k=car+headrest+hooks+leather+metal+purse",
+    guides: ["front-console-gap-filler-guide"]
+  },
+  {
+    id: "cordless-handheld-car-vacuum",
+    title: "Compact Cordless Handheld Car Vacuum (Crevice Nozzle)",
+    category: "Detailing & Vacuums",
+    budgetTier: "25-50",
+    budgetLabel: "Check live price",
+    bestFor: "Fast crumb pickups, floor mats, seat seams & door pockets",
+    whyPicked:
+      "A slim rechargeable vacuum eliminates dragging extension cords to the driveway — making quick 5-minute weekly resets realistic for apartments and busy garages.",
+    features: [
+      "Pair with a narrow crevice nozzle for crumbs around seat rails",
+      "Look for washable HEPA-style filters that trap fine cabin dust",
+      "Store indoors rather than in extreme summer heat to protect lithium batteries"
+    ],
+    image: "assets/prod-cordless-vacuum.jpg",
+    imageAlt: "Sleek matte charcoal cordless handheld car vacuum with brushed copper trim ring and crevice nozzle resting beside a dark rubberized SUV floor mat",
+    amazonUrl: "https://www.amazon.com/s?k=cordless+handheld+car+vacuum+hepa+usb+c",
+    guides: ["gentle-car-interior-cleaning-guide"]
+  },
+  {
+    id: "soft-interior-detailing-kit",
+    title: "Soft Boar-Hair Vent Brushes & Plush Microfiber Kit",
+    category: "Detailing & Vacuums",
+    budgetTier: "under-25",
+    budgetLabel: "Check live price",
+    bestFor: "Air vents, dashboards, infotainment bezels & leather seams",
+    whyPicked:
+      "Soft natural bristles lift trapped dust from tight vent slats and toggle switches without scratching piano-black trim, while dedicated microfiber towels protect sensitive screens.",
+    features: [
+      "Separate towels for glass/screens, dusty trim, and lower door jambs",
+      "Zero harsh scents or heavy gloss sprays — spray cleaner onto cloth, not screen",
+      "Pairs cleanly with a cordless vacuum during dusting"
+    ],
+    image: "assets/prod-detailing-kit.jpg",
+    imageAlt: "Car interior detailing kit on a warm oak bench featuring two matte charcoal boar-hair brushes, folded sage and cream microfiber towels, and an amber glass mist bottle",
+    amazonUrl: "https://www.amazon.com/s?k=car+interior+detailing+brush+kit+microfiber+towels",
+    guides: ["gentle-car-interior-cleaning-guide"]
+  }
+];
+
+window.GUIDES = [
+  {
+    slug: "guides/suv-trunk-organization-guide",
+    eyebrow: "Trunk & Cargo",
+    title: "How to Set Up a Calm, Clutter-Free SUV Trunk for Road Trips & Errands",
+    excerpt:
+      "Build a practical 3-zone cargo layout using collapsible dividers, weight-distribution habits, and a pre-buy measuring checklist.",
+    readTime: "7 min read",
+    image: "assets/prod-trunk-organizer.jpg",
+    imageAlt: "Collapsible matte charcoal SUV trunk organizer holding a folded wool blanket, canvas totes, water bottle, and umbrella"
+  },
+  {
+    slug: "guides/front-console-gap-filler-guide",
+    eyebrow: "Front Console",
+    title: "Front Console & Seat-Gap Reset: Stop Losing Keys Between the Car Seats",
+    excerpt:
+      "Compare slim seat-gap fillers, fitted armrest trays, and headrest hooks — plus what to measure so seat belts and console lids stay clear.",
+    readTime: "7 min read",
+    image: "assets/prod-seat-gap-filler.jpg",
+    imageAlt: "Slim leatherette seat-gap filler nestled neatly between a warm tan leather front seat and slate charcoal center console"
+  },
+  {
+    slug: "guides/gentle-car-interior-cleaning-guide",
+    eyebrow: "Detailing & Vacuums",
+    title: "The Gentle Car Interior Cleaning Routine: Microfiber, Brushes & Cordless Vacuums",
+    excerpt:
+      "Keep screens, leather seats, and air vents clean without harsh gloss sprays or swirl marks — grounded in AAA and US EPA guidance.",
+    readTime: "8 min read",
+    image: "assets/prod-detailing-kit.jpg",
+    imageAlt: "Soft interior detailing brushes, folded sage and cream microfiber towels, and an amber glass mist bottle beside an SUV door"
+  }
+];
