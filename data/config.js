@@ -11,9 +11,8 @@ window.SITE_CONFIG = {
   // Replace with your real contact email address
   contactEmail: "hello@neatdrivelab.com",
 
-  // Replace with your Amazon.com US Associates tracking ID (ends with -20)
-  // Example: "neatdrivelab-20"
-  amazonTag: "YOUR-NEW-TAG-20",
+  // Amazon.com US Associates tracking ID
+  amazonTag: "carco7-20",
 
   // Official FTC / Amazon Associates disclosure wording
   shortDisclosure:
