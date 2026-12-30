@@ -11,6 +11,25 @@
  */
 window.PRODUCTS = [
   {
+    id: "rove-r2-dual-dash-cam",
+    title: "ROVE R2 Dual Dash Cam Front & Rear (STARVIS 2, 128GB Included)",
+    category: "Front Console",
+    budgetTier: "over-50",
+    budgetLabel: "Check live price",
+    bestFor: "US commuters, SUVs & road-trip front/rear trip recording",
+    whyPicked:
+      "Front camera captures 2.5K native (upscaled to 4K 2160p) with a Sony STARVIS 2 IMX675 sensor and F1.5 aperture plus a 1080p rear lens, built-in GPS, 5.8GHz Wi-Fi, supercapacitor, and an included ROVE PRO 128GB microSD card.",
+    features: [
+      "1.45\"D × 3.64\"W × 2.5\"H compact mount with 3\"-class IPS display",
+      "Dual-band 5.8GHz/2.4GHz Wi-Fi, built-in GPS & supercapacitor",
+      "Includes 128GB card, charger, trim tool & clips (hardwire kit separate)"
+    ],
+    image: "assets/prod-rove-r2-dual-dash-cam.jpg",
+    imageAlt: "Compact matte black dual dash cam mounted high behind the rearview mirror of a sunlit American SUV with power cable tucked cleanly along the headliner",
+    amazonUrl: "https://link.amazon/B011Kpi7R",
+    guides: ["rove-r2-dual-dash-cam-guide"]
+  },
+  {
     id: "collapsible-trunk-organizer",
     title: "Collapsible 3-Compartment SUV Trunk Organizer",
     category: "Trunk & Cargo",
@@ -165,6 +184,16 @@ window.PRODUCTS = [
 ];
 
 window.GUIDES = [
+  {
+    slug: "guides/rove-r2-dual-dash-cam-guide",
+    eyebrow: "Front Cabin Tech",
+    title: "ROVE R2 Dual Dash Cam Guide: Verified Specs, Upscaled 4K & Clean Cabin Setup",
+    excerpt:
+      "Honest breakdown of the STARVIS 2 IMX675 sensor, upscaled vs. native 4K, included 128GB card, supercapacitor heat notes, and a clean windshield routing checklist.",
+    readTime: "8 min read",
+    image: "assets/prod-rove-r2-dual-dash-cam.jpg",
+    imageAlt: "Compact dual dash cam mounted high behind the rearview mirror of a sunlit American SUV with hidden headliner wiring"
+  },
   {
     slug: "guides/suv-trunk-organization-guide",
     eyebrow: "Trunk & Cargo",
