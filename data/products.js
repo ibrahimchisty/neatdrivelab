@@ -11,6 +11,25 @@
  */
 window.PRODUCTS = [
   {
+    id: "redtiger-f7np-4k-dash-cam",
+    title: "REDTIGER F7NP 4K Dash Cam Front & Rear (STARVIS 2, 128GB Card)",
+    category: "Front Console",
+    budgetTier: "over-50",
+    budgetLabel: "Check live price",
+    bestFor: "SUVs, sedans & road-trippers wanting suction GPS mount + long rear cable",
+    whyPicked:
+      "Pairs a 170° 4K front lens and 140° 1080p in-car rear lens with a Sony STARVIS 2 sensor, 5.8GHz Wi-Fi, 360° suction-cup GPS mount, two electrostatic stickers, supercapacitor, and included 128GB memory card.",
+    features: [
+      "11.5 ft front power cable & generous 21.3 ft rear camera cable",
+      "5.8GHz Wi-Fi (up to 20 MB/s), built-in GPS & supercapacitor",
+      "Includes 128GB card, 2 electrostatic stickers, clips & trim tool"
+    ],
+    image: "assets/prod-redtiger-f7np-dash-cam.jpg",
+    imageAlt: "Slim matte black dual dash cam mounted high on a sunlit American SUV windshield via a compact suction-cup GPS bracket with hidden headliner wiring",
+    amazonUrl: "https://link.amazon/B0fkf1y7g",
+    guides: ["redtiger-f7np-4k-dash-cam-guide"]
+  },
+  {
     id: "rove-r2-dual-dash-cam",
     title: "ROVE R2 Dual Dash Cam Front & Rear (STARVIS 2, 128GB Included)",
     category: "Front Console",
@@ -184,6 +203,16 @@ window.PRODUCTS = [
 ];
 
 window.GUIDES = [
+  {
+    slug: "guides/redtiger-f7np-4k-dash-cam-guide",
+    eyebrow: "Front Cabin Tech",
+    title: "REDTIGER F7NP 4K Dash Cam Guide: Verified Specs, Cable Lengths & ROVE Comparison",
+    excerpt:
+      "Verified spec guide covering the 170° front lens, suction-cup GPS mount, 21.3 ft rear wire, included 128GB card, and head-to-head ROVE R2 Dual comparison.",
+    readTime: "8 min read",
+    image: "assets/prod-redtiger-f7np-dash-cam.jpg",
+    imageAlt: "Compact suction-cup GPS dual dash cam mounted high behind the rearview mirror of a sunlit American SUV"
+  },
   {
     slug: "guides/rove-r2-dual-dash-cam-guide",
     eyebrow: "Front Cabin Tech",
