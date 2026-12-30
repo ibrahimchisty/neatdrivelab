@@ -11,6 +11,25 @@
  */
 window.PRODUCTS = [
   {
+    id: "mabett-bronco-console-organizer",
+    title: "Mabett Double-Layer Console Organizer (2025–2026 Bronco 4-Door Auto)",
+    category: "Front Console",
+    budgetTier: "under-25",
+    budgetLabel: "Check live price",
+    bestFor: "2025–2026 Ford Bronco 4-Door Automatic trims (NOT Sport / 2-Door / Manual)",
+    whyPicked:
+      "Two-tier matte ABS set (upper + lower trays, 7.56\"D × 7.36\"W × 3.86\"H, 1.08 lbs) custom-molded for 2025–2026 Bronco 4-Door Automatic consoles with removable non-slip rubber liners, coin slot, and reserved 12V port cutout.",
+    features: [
+      "Fits 2025–2026 Bronco 4-Door Auto (Base to Raptor); excludes 2-Door, Manual & Sport",
+      "Includes both upper and lower matte ABS trays (zero drilling or tape)",
+      "Removable non-slip rubber mats, built-in coin slot & power-port cutout"
+    ],
+    image: "assets/prod-bronco-console-organizer.jpg",
+    imageAlt: "Fitted matte black ABS double-layer center console organizer tray with charcoal non-slip rubber mats, coin slot, sunglasses, wallet, cable, and key fob inside a modern adventure SUV",
+    amazonUrl: "https://link.amazon/B0dlLmSTu",
+    guides: ["ford-bronco-center-console-organizer-guide"]
+  },
+  {
     id: "hotor-foldable-trunk-organizer",
     title: "HOTOR Foldable Car Trunk Organizer (31.89\"D × 12.6\"W, 60+ lb)",
     category: "Trunk & Cargo",
@@ -241,6 +260,16 @@ window.PRODUCTS = [
 ];
 
 window.GUIDES = [
+  {
+    slug: "guides/ford-bronco-center-console-organizer-guide",
+    eyebrow: "Front Console · Bronco Fit",
+    title: "2025–2026 Ford Bronco Center Console Organizer Guide: Mabett Double-Layer Fit & Specs",
+    excerpt:
+      "Why 2025–2026 4-Door Automatic Broncos need a specific dual-tray console insert — trim compatibility matrix, exclusions (Sport/2-Door/Manual), specs & checklist.",
+    readTime: "8 min read",
+    image: "assets/prod-bronco-console-organizer.jpg",
+    imageAlt: "Fitted matte black ABS double-layer center console organizer tray inside a sunlit modern adventure SUV"
+  },
   {
     slug: "guides/hotor-foldable-trunk-organizer-guide",
     eyebrow: "Trunk & Cargo",
