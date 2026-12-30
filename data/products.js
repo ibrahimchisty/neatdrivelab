@@ -11,6 +11,25 @@
  */
 window.PRODUCTS = [
   {
+    id: "hotor-foldable-trunk-organizer",
+    title: "HOTOR Foldable Car Trunk Organizer (31.89\"D × 12.6\"W, 60+ lb)",
+    category: "Trunk & Cargo",
+    budgetTier: "under-25",
+    budgetLabel: "Check live price",
+    bestFor: "SUV cargo bays, wide sedan trunks & weekly grocery hauls",
+    whyPicked:
+      "Sturdy Oxford-cloth trunk organizer (31.89\"D × 12.6\"W × 10.63\"H, 2.51 lbs empty) with 3 main compartments, 6 stretchy mesh pockets, thickened base rated over 60 lbs, and side Velcro strips for half-fold or flat storage.",
+    features: [
+      "31.89\"D × 12.6\"W × 10.63\"H unfolded; folds flat or halfway",
+      "Oxford cloth with reinforced stitching & over 60 lb base rating",
+      "3 main compartments + 6 exterior stretchy mesh side pockets"
+    ],
+    image: "assets/prod-hotor-trunk-organizer.jpg",
+    imageAlt: "Wide matte black three-compartment Oxford fabric trunk organizer with stretchy mesh pockets holding an umbrella and microfiber cloth beside grocery bags inside a sunlit SUV",
+    amazonUrl: "https://link.amazon/B06AXR0q3",
+    guides: ["hotor-foldable-trunk-organizer-guide"]
+  },
+  {
     id: "auxito-portable-tire-inflator",
     title: "AUXITO 150 PSI Cordless Portable Tire Inflator (5200mAh, LED)",
     category: "Trunk & Cargo",
@@ -222,6 +241,16 @@ window.PRODUCTS = [
 ];
 
 window.GUIDES = [
+  {
+    slug: "guides/hotor-foldable-trunk-organizer-guide",
+    eyebrow: "Trunk & Cargo",
+    title: "HOTOR Foldable Trunk Organizer Guide: Verified Specs, 31.89-Inch Fit & Cargo Setup",
+    excerpt:
+      "Full 31.89×12.6×10.63 in. footprint, 3 compartments, 6 mesh pockets, half-fold Velcro mode, over 60 lb base rating, and a quick SUV measuring checklist.",
+    readTime: "8 min read",
+    image: "assets/prod-hotor-trunk-organizer.jpg",
+    imageAlt: "Wide matte black three-compartment Oxford fabric trunk organizer loaded with grocery bags and rolled wool blanket inside a sunlit SUV"
+  },
   {
     slug: "guides/auxito-portable-tire-inflator-guide",
     eyebrow: "Trunk & Cargo",
