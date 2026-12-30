@@ -11,6 +11,25 @@
  */
 window.PRODUCTS = [
   {
+    id: "auxito-portable-tire-inflator",
+    title: "AUXITO 150 PSI Cordless Portable Tire Inflator (5200mAh, LED)",
+    category: "Trunk & Cargo",
+    budgetTier: "25-50",
+    budgetLabel: "Check live price",
+    bestFor: "SUV trunk kits, monthly cold tire checks & road trips",
+    whyPicked:
+      "Compact 2.7\"×2.3\"×6.6\" (1.41 lb) rechargeable air compressor delivers up to 150 PSI and 40 L/min claimed airflow with auto shut-off, sunlight-readable dual PSI screen, 5V/2A USB power bank port, and an 800-lumen LED light.",
+    features: [
+      "5200mAh battery (4+N modes: Car, Motorcycle, Bike, Ball & Custom)",
+      "Auto shut-off + simultaneous real-time/preset dual display (±1 PSI)",
+      "Compact 1.41 lb black ABS body tucks inside a trunk organizer pocket"
+    ],
+    image: "assets/prod-auxito-tire-inflator.jpg",
+    imageAlt: "Compact matte black cordless tire inflator with coiled hose resting beside a matte charcoal collapsible trunk organizer in a sunlit SUV cargo bay",
+    amazonUrl: "https://link.amazon/B00u4tq1Z",
+    guides: ["auxito-portable-tire-inflator-guide"]
+  },
+  {
     id: "redtiger-f7np-4k-dash-cam",
     title: "REDTIGER F7NP 4K Dash Cam Front & Rear (STARVIS 2, 128GB Card)",
     category: "Front Console",
@@ -203,6 +222,16 @@ window.PRODUCTS = [
 ];
 
 window.GUIDES = [
+  {
+    slug: "guides/auxito-portable-tire-inflator-guide",
+    eyebrow: "Trunk & Cargo",
+    title: "AUXITO 150 PSI Cordless Tire Inflator Guide: Verified Specs, Trunk Fit & Cold Tire Routine",
+    excerpt:
+      "How a 1.41 lb cordless inflator tucks inside a trunk organizer pocket — covering 5200mAh specs, auto shut-off, battery heat care, and AAA cold tire habits.",
+    readTime: "7 min read",
+    image: "assets/prod-auxito-tire-inflator.jpg",
+    imageAlt: "Compact matte black cordless tire inflator resting beside a collapsible SUV trunk organizer in sunlit pine woods"
+  },
   {
     slug: "guides/redtiger-f7np-4k-dash-cam-guide",
     eyebrow: "Front Cabin Tech",
