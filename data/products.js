@@ -11,6 +11,25 @@
  */
 window.PRODUCTS = [
   {
+    id: "rerpro-bronco-tailgate-bag",
+    title: "RERPRO 7-Piece Tailgate Storage Bag Set (2021–2026 Bronco 2/4-Door)",
+    category: "Trunk & Cargo",
+    budgetTier: "25-50",
+    budgetLabel: "Check live price",
+    bestFor: "2021–2026 full-size Ford Bronco 2-Door & 4-Door (NOT Bronco Sport)",
+    whyPicked:
+      "No-drill 7-piece tailgate storage kit (1 mounting base panel + 6 detachable water-resistant Oxford-cloth pouches, 2.92 lbs total) that attaches to existing Ford Bronco tailgate holes using hooks, straps, and Velcro.",
+    features: [
+      "Fits 2021–2026 full-size Ford Bronco 2-Door & 4-Door (excludes Bronco Sport)",
+      "7-piece set: 1 tailgate bag base + 6 detachable black Oxford storage bags",
+      "Water-resistant, wear-resistant Oxford cloth (2.92 lbs) — zero drilling required"
+    ],
+    image: "assets/prod-bronco-tailgate-bag.jpg",
+    imageAlt: "Matte black 7-piece Oxford cloth tailgate storage bag panel with six detachable zippered pouches mounted on the inside rear swing gate of a modern Ford Bronco SUV",
+    amazonUrl: "https://link.amazon/B00cNFmEU",
+    guides: ["ford-bronco-tailgate-storage-bag-guide"]
+  },
+  {
     id: "mabett-bronco-console-organizer",
     title: "Mabett Double-Layer Console Organizer (2025–2026 Bronco 4-Door Auto)",
     category: "Front Console",
@@ -260,6 +279,16 @@ window.PRODUCTS = [
 ];
 
 window.GUIDES = [
+  {
+    slug: "guides/ford-bronco-tailgate-storage-bag-guide",
+    eyebrow: "Trunk & Cargo · Bronco Hub",
+    title: "2021–2026 Ford Bronco Tailgate Storage Bag Guide: RERPRO 7-Piece Fit & Setup",
+    excerpt:
+      "Turn dead swing-gate space into 6 detachable water-resistant Oxford pouches — verified 2-Door & 4-Door fitment (NOT Bronco Sport), no-drill install & packing layout.",
+    readTime: "8 min read",
+    image: "assets/prod-bronco-tailgate-bag.jpg",
+    imageAlt: "Matte black 7-piece Oxford cloth tailgate storage bag panel with six detachable pouches mounted on the inside rear swing gate of a modern Ford Bronco"
+  },
   {
     slug: "guides/ford-bronco-center-console-organizer-guide",
     eyebrow: "Front Console · Bronco Fit",
