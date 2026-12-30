@@ -2,40 +2,40 @@
 <rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>NeatDriveLab — Calm Car Interior &amp; Road Trip Finds</title>
-    <link>https://neatdrivelab.workers.dev/</link>
+    <link>https://neatdrivelab.thetidyhomelab.workers.dev/</link>
     <description>Practical, no-drill car interior organizers, road-trip trunk layouts, and gentle cabin care guides for US drivers.</description>
     <language>en-us</language>
-    <atom:link href="https://neatdrivelab.workers.dev/pinterest-feed.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="https://neatdrivelab.thetidyhomelab.workers.dev/pinterest-feed.xml" rel="self" type="application/rss+xml" />
     <lastBuildDate>Tue, 29 Dec 2026 18:00:00 +0000</lastBuildDate>
 
     <item>
       <title>Pack a Calm, Clutter-Free SUV Trunk for Road Trips &amp; Errands</title>
-      <link>https://neatdrivelab.workers.dev/guides/suv-trunk-organization-guide</link>
-      <guid isPermaLink="true">https://neatdrivelab.workers.dev/guides/suv-trunk-organization-guide</guid>
+      <link>https://neatdrivelab.thetidyhomelab.workers.dev/guides/suv-trunk-organization-guide</link>
+      <guid isPermaLink="true">https://neatdrivelab.thetidyhomelab.workers.dev/guides/suv-trunk-organization-guide</guid>
       <pubDate>Tue, 29 Dec 2026 18:00:00 +0000</pubDate>
       <description>Tired of groceries rolling across your SUV cargo bay? Use this 3-zone trunk organization setup with collapsible dividers, AAA-backed weight balance habits, and an interactive measuring checklist. #carorganization #trunkorganizer #roadtripessentials #suvorganization #neatdrivelab</description>
-      <enclosure url="https://neatdrivelab.workers.dev/pins/pin-trunk-road-trip.jpg" length="208345" type="image/jpeg" />
-      <media:content url="https://neatdrivelab.workers.dev/pins/pin-trunk-road-trip.jpg" medium="image" type="image/jpeg" width="1000" height="1500" />
+      <enclosure url="https://neatdrivelab.thetidyhomelab.workers.dev/pins/pin-trunk-road-trip.jpg" length="208278" type="image/jpeg" />
+      <media:content url="https://neatdrivelab.thetidyhomelab.workers.dev/pins/pin-trunk-road-trip.jpg" medium="image" type="image/jpeg" width="1000" height="1500" />
     </item>
 
     <item>
       <title>Stop Losing Keys Between the Car Seats (Front Console Reset)</title>
-      <link>https://neatdrivelab.workers.dev/guides/front-console-gap-filler-guide</link>
-      <guid isPermaLink="true">https://neatdrivelab.workers.dev/guides/front-console-gap-filler-guide</guid>
+      <link>https://neatdrivelab.thetidyhomelab.workers.dev/guides/front-console-gap-filler-guide</link>
+      <guid isPermaLink="true">https://neatdrivelab.thetidyhomelab.workers.dev/guides/front-console-gap-filler-guide</guid>
       <pubDate>Tue, 29 Dec 2026 15:00:00 +0000</pubDate>
       <description>Keep keys, sunglasses, and toll cards from sliding into seat rails. Compare slim seat-gap fillers, fitted armrest trays, and headrest hooks with a quick pre-buy clearance checklist. #carseatgapfiller #consoleorganizer #commutercar #carinterior #neatdrivelab</description>
-      <enclosure url="https://neatdrivelab.workers.dev/pins/pin-commuter-console.jpg" length="200025" type="image/jpeg" />
-      <media:content url="https://neatdrivelab.workers.dev/pins/pin-commuter-console.jpg" medium="image" type="image/jpeg" width="1000" height="1500" />
+      <enclosure url="https://neatdrivelab.thetidyhomelab.workers.dev/pins/pin-commuter-console.jpg" length="199963" type="image/jpeg" />
+      <media:content url="https://neatdrivelab.thetidyhomelab.workers.dev/pins/pin-commuter-console.jpg" medium="image" type="image/jpeg" width="1000" height="1500" />
     </item>
 
     <item>
       <title>Gentle Car Interior Cleaning Routine (Microfiber &amp; Cordless Vacuum)</title>
-      <link>https://neatdrivelab.workers.dev/guides/gentle-car-interior-cleaning-guide</link>
-      <guid isPermaLink="true">https://neatdrivelab.workers.dev/guides/gentle-car-interior-cleaning-guide</guid>
+      <link>https://neatdrivelab.thetidyhomelab.workers.dev/guides/gentle-car-interior-cleaning-guide</link>
+      <guid isPermaLink="true">https://neatdrivelab.thetidyhomelab.workers.dev/guides/gentle-car-interior-cleaning-guide</guid>
       <pubDate>Tue, 29 Dec 2026 12:00:00 +0000</pubDate>
       <description>Skip shiny dashboard glare and scratchy paper towels. Follow this 20-minute top-to-bottom car interior cleaning routine with soft vent brushes, microfiber cloths, and a cordless handheld vacuum. #carcleaning #cardetailing #cordlesscarvacuum #carinteriorcare #neatdrivelab</description>
-      <enclosure url="https://neatdrivelab.workers.dev/pins/pin-interior-cleaning.jpg" length="217286" type="image/jpeg" />
-      <media:content url="https://neatdrivelab.workers.dev/pins/pin-interior-cleaning.jpg" medium="image" type="image/jpeg" width="1000" height="1500" />
+      <enclosure url="https://neatdrivelab.thetidyhomelab.workers.dev/pins/pin-interior-cleaning.jpg" length="217229" type="image/jpeg" />
+      <media:content url="https://neatdrivelab.thetidyhomelab.workers.dev/pins/pin-interior-cleaning.jpg" medium="image" type="image/jpeg" width="1000" height="1500" />
     </item>
   </channel>
 </rss>

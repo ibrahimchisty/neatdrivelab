@@ -7,7 +7,7 @@ window.SITE_CONFIG = {
   siteName: "NeatDriveLab",
   tagline: "Calm cabins, smarter road trips.",
   // Replace with your live Cloudflare Workers Static Assets URL or custom .com domain
-  siteUrl: "https://neatdrivelab.workers.dev/",
+  siteUrl: "https://neatdrivelab.thetidyhomelab.workers.dev/",
   // Replace with your real contact email address
   contactEmail: "hello@neatdrivelab.com",
 
