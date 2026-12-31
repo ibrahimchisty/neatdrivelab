@@ -318,6 +318,26 @@ window.PRODUCTS = [
 
 window.GUIDES = [
   {
+    slug: "guides/how-to-stop-groceries-rolling-in-trunk",
+    eyebrow: "Problem Solver · Trunk & Cargo",
+    title: "How to Stop Groceries Rolling Around in Your SUV Trunk (7 Quiet Fixes)",
+    excerpt:
+      "Keep milk, eggs, and produce upright on carpet or slick rubber cargo mats using heavy-low balance, fabric bins, blanket wedges & a 2-minute loading routine.",
+    readTime: "8 min read",
+    image: "assets/guide-groceries-trunk-fixes.jpg",
+    imageAlt: "Open rear cargo bay of a sunlit SUV with groceries standing upright inside a structured matte charcoal fabric organizer and canvas totes on a rubber liner"
+  },
+  {
+    slug: "guides/bronco-carpet-vs-washout-floors-guide",
+    eyebrow: "Problem Solver · Bronco Hub",
+    title: "Ford Bronco Carpet vs. Rubberized Washout Floors: 5-Second ID Guide",
+    excerpt:
+      "Visual driveway check to spot carpet vs. drain-plug washout floors, 2-Door vs. 4-Door, Sport badge differences & 2025–2026 console vents before buying mats.",
+    readTime: "7 min read",
+    image: "assets/guide-bronco-carpet-washout.jpg",
+    imageAlt: "Side-by-side comparison of dark Ford Bronco automotive carpet floor with retention posts on the left and textured black rubberized washout floor with a round drain plug on the right"
+  },
+  {
     slug: "guides/ford-bronco-floor-mats-cargo-liner-guide",
     eyebrow: "All-Weather Care · Bronco Hub",
     title: "2021–2027 Ford Bronco Floor Mats & Cargo Liner Guide: 3W 8-Piece TPE Fit",
