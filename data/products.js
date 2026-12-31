@@ -11,6 +11,25 @@
  */
 window.PRODUCTS = [
   {
+    id: "tacobro-bronco-door-organizer",
+    title: "TACOBRO 4-Piece Door Handle Organizer (2021–2026 Bronco 4-Door)",
+    category: "Backseat & Kids",
+    budgetTier: "under-25",
+    budgetLabel: "Check live price",
+    bestFor: "2021–2026 full-size Ford Bronco 4-Door Soft Top & Hard Top (NOT 2-Door / Sport)",
+    whyPicked:
+      "Snap-fit 4-piece matte black ABS inner door handle tray set (8.26\"L × 2.36\"W, 10.6 oz total) with removable non-slip rubber pads and Q-L/Q-R/H-L/H-R position labels — zero tools or drilling.",
+    features: [
+      "Fits 2021–2026 Bronco 4-Door (Soft & Hard Top); excludes 2-Door & Bronco Sport",
+      "4 matte black ABS inserts labeled Q-L, Q-R, H-L & H-R for front/rear doors",
+      "Removable non-slip rubber pads lift out for easy water rinsing (tool-free install)"
+    ],
+    image: "assets/prod-bronco-door-organizer.jpg",
+    imageAlt: "Matte black ABS snap-fit inner door handle storage tray lined with a dark charcoal non-slip rubber pad neatly holding sunglasses, a key fob, and a leather cardholder inside a sunlit Ford Bronco door",
+    amazonUrl: "https://link.amazon/B03M0uisk",
+    guides: ["ford-bronco-door-handle-organizer-guide"]
+  },
+  {
     id: "rerpro-bronco-tailgate-bag",
     title: "RERPRO 7-Piece Tailgate Storage Bag Set (2021–2026 Bronco 2/4-Door)",
     category: "Trunk & Cargo",
@@ -279,6 +298,16 @@ window.PRODUCTS = [
 ];
 
 window.GUIDES = [
+  {
+    slug: "guides/ford-bronco-door-handle-organizer-guide",
+    eyebrow: "Backseat & Doors · Bronco Hub",
+    title: "2021–2026 Ford Bronco Door Handle Organizer Guide: TACOBRO 4-Piece Snap-Fit Setup",
+    excerpt:
+      "Turn all four Bronco inner door handle cavities into non-slip storage for sunglasses, keys & cards — 4-Door fitment (NOT Sport/2-Door), labels, specs & checklist.",
+    readTime: "8 min read",
+    image: "assets/prod-bronco-door-organizer.jpg",
+    imageAlt: "Matte black ABS snap-fit inner door handle storage tray lined with a dark charcoal non-slip rubber pad neatly holding sunglasses, a key fob, and a leather cardholder inside a sunlit Ford Bronco door"
+  },
   {
     slug: "guides/ford-bronco-tailgate-storage-bag-guide",
     eyebrow: "Trunk & Cargo · Bronco Hub",
