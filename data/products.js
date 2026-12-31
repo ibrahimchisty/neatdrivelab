@@ -11,6 +11,25 @@
  */
 window.PRODUCTS = [
   {
+    id: "3w-bronco-floor-mats",
+    title: "3W 8-Piece Full Protection TPE Floor Mats & Cargo Liner (2021–2027 Bronco 4-Door)",
+    category: "Detailing & Vacuums",
+    budgetTier: "over-50",
+    budgetLabel: "Check live price",
+    bestFor: "2021–2027 Ford Bronco 4-Door with CARPET floors (NOT Sport / 2-Door / Washout)",
+    whyPicked:
+      "8-piece laser 3D-scanned 100% odorless TPE full protection kit (23.3 lbs, 32\"×22\"×5\" pack) covering front/rear footwells, cargo floor & backrest panels with ~3 in. raised edges and factory clip fit.",
+    features: [
+      "Fits 2021–2027 Bronco 4-Door carpet floors (excludes Sport, 2-Door & washout vinyl)",
+      "8-piece full set: floor liners, rear cargo mat & backrest protectors (23.3 lbs)",
+      "Waterproof, odorless 100% TPE with ~3 in. raised edges — snaps onto factory clips"
+    ],
+    image: "assets/prod-bronco-floor-mats.jpg",
+    imageAlt: "Open side doors of a sunlit left-hand drive Ford Bronco 4-Door showing matte black 3D-molded TPE all-weather floor liners with raised curved edges and factory retention clips snapped flat over carpet",
+    amazonUrl: "https://link.amazon/B0fQuwKaI",
+    guides: ["ford-bronco-floor-mats-cargo-liner-guide"]
+  },
+  {
     id: "tacobro-bronco-door-organizer",
     title: "TACOBRO 4-Piece Door Handle Organizer (2021–2026 Bronco 4-Door)",
     category: "Backseat & Kids",
@@ -298,6 +317,16 @@ window.PRODUCTS = [
 ];
 
 window.GUIDES = [
+  {
+    slug: "guides/ford-bronco-floor-mats-cargo-liner-guide",
+    eyebrow: "All-Weather Care · Bronco Hub",
+    title: "2021–2027 Ford Bronco Floor Mats & Cargo Liner Guide: 3W 8-Piece TPE Fit",
+    excerpt:
+      "8-piece laser 3D-scanned odorless TPE liners (footwells + cargo + backrest, 23.3 lbs) for Bronco 4-Door carpet floors — NOT Sport, 2-Door, or washout vinyl.",
+    readTime: "8 min read",
+    image: "assets/prod-bronco-floor-mats.jpg",
+    imageAlt: "Open side doors of a sunlit left-hand drive Ford Bronco 4-Door showing matte black 3D-molded TPE all-weather floor liners snapped flat over carpet"
+  },
   {
     slug: "guides/ford-bronco-door-handle-organizer-guide",
     eyebrow: "Backseat & Doors · Bronco Hub",
