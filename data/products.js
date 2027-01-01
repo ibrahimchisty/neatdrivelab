@@ -318,6 +318,56 @@ window.PRODUCTS = [
 
 window.GUIDES = [
   {
+    slug: "guides/stop-car-windshield-fogging-inside-guide",
+    eyebrow: "Problem Solver · Winter Care",
+    title: "How to Stop Car Windshield Fogging Up Inside (Winter & Rain Fixes)",
+    excerpt:
+      "The exact 4-button A/C + fresh-air defog sequence, removing oily interior glass film, and clearing 5 hidden cabin moisture traps on cold mornings.",
+    readTime: "7 min read",
+    image: "assets/guide-windshield-defog.jpg",
+    imageAlt: "Inside view of a sunlit left-hand drive SUV looking through a clear winter windshield with a folded waffle-weave microfiber cloth on the center console"
+  },
+  {
+    slug: "guides/tpe-vs-rubber-vs-carpet-floor-mats-guide",
+    eyebrow: "Comparison Guide · Interior Care",
+    title: "TPE vs. Rubber vs. Carpet Car Floor Mats: Honest Side-by-Side Comparison",
+    excerpt:
+      "Compare hot-weather odor, winter snow and salt containment, weight, hose-off cleaning speed, and pedal-clip safety across all three floor mat materials.",
+    readTime: "8 min read",
+    image: "assets/guide-tpe-rubber-carpet.jpg",
+    imageAlt: "Three-panel visual comparison showing dark plush automotive carpet floor, ribbed black rubber flooring, and sleek 3D-molded matte black TPE floor liner side by side"
+  },
+  {
+    slug: "guides/how-to-remove-dog-hair-from-car-carpet",
+    eyebrow: "Problem Solver · Pet Owners",
+    title: "How to Get Dog Hair Out of Car Carpet & Cloth Seats (No-Damage Method)",
+    excerpt:
+      "Why vacuums alone lose to short shedding coats — compare silicone brushes, damp gloves, tape rollers & stones for a gentle 20-minute upholstery reset.",
+    readTime: "7 min read",
+    image: "assets/guide-dog-hair-car.jpg",
+    imageAlt: "Sunlit SUV dark charcoal cloth rear bench seat cleaned beside a matte silicone rubber pet hair brush, sage microfiber cloth, and compact handheld vacuum"
+  },
+  {
+    slug: "guides/how-to-remove-musty-smell-from-car-interior",
+    eyebrow: "Problem Solver · Cabin Air",
+    title: "How to Get Rid of Musty, Damp Smell Inside Your Car (Find the Source First)",
+    excerpt:
+      "Skip heavy masking sprays. Run this 4-spot moisture hunt for wet carpet pads, clogged drains & damp filters — then dry and neutralize cabin odor cleanly.",
+    readTime: "8 min read",
+    image: "assets/guide-musty-car-smell.jpg",
+    imageAlt: "Two-panel editorial view of a bright aired-out SUV interior beside boar-hair brushes, folded microfiber cloths, and an amber glass spray bottle"
+  },
+  {
+    slug: "guides/how-to-pack-suv-for-family-road-trip",
+    eyebrow: "Planning Guide · Road Trips",
+    title: "How to Pack & Organize a Family SUV for a Long US Road Trip",
+    excerpt:
+      "A calm 4-zone packing map with soft duffel vs. hard suitcase tips, clear rear sightline safety rules, snack zones & one overnight hotel grab bag.",
+    readTime: "8 min read",
+    image: "assets/guide-family-road-trip-pack.jpg",
+    imageAlt: "Three-zone family SUV road trip collage showing backseat organizer pocket, loaded charcoal cargo organizer, and compact hanging car trash bin"
+  },
+  {
     slug: "guides/how-to-stop-groceries-rolling-in-trunk",
     eyebrow: "Problem Solver · Trunk & Cargo",
     title: "How to Stop Groceries Rolling Around in Your SUV Trunk (7 Quiet Fixes)",
