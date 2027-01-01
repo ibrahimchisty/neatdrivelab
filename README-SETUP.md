@@ -30,3 +30,17 @@ Orey file: **`data/config.js`**
 1. Pinterest Business profile DP: `assets/neatdrivelab-pinterest-dp.png` (800×800 circle-safe PNG).
 2. RSS Auto-Publish feed URL: `https://<your-live-domain>/pinterest-feed.xml`
 3. Manual bulk CSV upload file: `pinterest-bulk-upload.csv` (exact 8 official Pinterest headers).
+
+## Step 5: Mandatory Per-Article SEO Checklist (Every New Guide: 90–100/100)
+Every future NeatDriveLab article (product guide OR pure informational/comparison guide) MUST pass all of these before pushing to `main`:
+- **Word count:** `1,500–1,900` prose words (excluding nav/header/figure/footer).
+- **`<title>` tag:** `35–65` characters, ending `| NeatDriveLab` (zero SERP truncation).
+- **`meta description`:** `125–160` characters, clear benefit + fitment/scope.
+- **Internal links (in body, excluding nav/footer):** `4+` outgoing `/guides/...` links **and** cross-link back from `2–3` related existing guides so every guide keeps `3+` incoming links (zero orphan pages).
+- **External authority links:** `2–3` live HTTP-200 non-competing sources (`rel="noopener"`), e.g., AAA, EPA Safer Choice, manufacturer/safety guides.
+- **Structure:** Single `<h1>`, `5+` `<h2>` sections, numbered clickable TOC, comparison table, Pros & Cons, interactive `data-checklist`, `5` FAQ accordions.
+- **Schemas & Meta:** Extensionless canonical, OG + Twitter Card tags, valid `Article` + `BreadcrumbList` + `FAQPage` JSON-LD (FAQ text matching HTML).
+- **Policy & Hygiene:** Zero `$`, zero stray `*`, zero hardcoded dollar prices, zero fake ratings/test claims; preserve `link.amazon`/`amzn.to` verbatim (`rel="nofollow sponsored noopener" target="_blank"`, NEVER append `?tag=`).
+- **Media & Automation:** Warm editorial 4:3 image (`1152×864`) + visually inspected `1000×1500` JPEG pin; sync `data/products.js`, `index.html` counts, `sitemap.xml`, `pinterest-feed.xml` (exact disk byte length!), and `pinterest-bulk-upload.csv`.
+- **Verification:** `node --check`, JSON-LD/XML/CSV validation, push to `main`, and verify live HTTP `200` for normal + `Pinterestbot/1.0` UA.
+
