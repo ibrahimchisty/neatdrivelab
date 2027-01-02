@@ -318,6 +318,46 @@ window.PRODUCTS = [
 
 window.GUIDES = [
   {
+    slug: "guides/backseat-car-organizer-buying-guide",
+    eyebrow: "Buying Guide · Backseat & Kids",
+    title: "Backseat Car Organizer & Kick Mat Buying Guide (Family SUV Fit)",
+    excerpt:
+      "Compare waterproof 600D Oxford kick mats, felt caddies & tablet sleeves — headrest-post fit, side-airbag strap safety & easy scuff cleaning.",
+    readTime: "8 min read",
+    image: "assets/guide-backseat-organizer.jpg",
+    imageAlt: "Two-panel view showing a matte charcoal backseat organizer behind a warm tan leather seat and brushed copper headrest hooks holding a canvas tote"
+  },
+  {
+    slug: "guides/car-pet-hair-remover-brush-buying-guide",
+    eyebrow: "Buying Guide · Detailing & Pets",
+    title: "How to Pick a Car Pet Hair Remover Brush (Fabric-Safety Guide)",
+    excerpt:
+      "Compare soft silicone brushes, flat rubber blades, static rollers & stones with an exact fabric-safety chart for carpet, cloth seats & leather.",
+    readTime: "7 min read",
+    image: "assets/guide-pet-hair-brush.jpg",
+    imageAlt: "Close-up of a matte charcoal silicone rubber pet hair detailing brush resting cleanly on dark SUV cloth upholstery beside a sage microfiber cloth"
+  },
+  {
+    slug: "guides/leakproof-car-trash-can-buying-guide",
+    eyebrow: "Buying Guide · Backseat & Kids",
+    title: "How to Choose a Leakproof Car Trash Can (Placement & Odor Guide)",
+    excerpt:
+      "Hanging headrest bags vs. weighted floor bins vs. cupholder minis — wipe-clean PEVA liners, lid styles, rear-vent checks & odor-free habits.",
+    readTime: "8 min read",
+    image: "assets/guide-car-trash-can.jpg",
+    imageAlt: "Two-panel view of a matte charcoal compact hanging leakproof car trash bin and a tidy SUV trunk organizer"
+  },
+  {
+    slug: "guides/car-seat-gap-filler-buying-guide",
+    eyebrow: "Buying Guide · Front Console",
+    title: "How to Choose a Car Seat Gap Filler (Buckle-Safe Fitment Guide)",
+    excerpt:
+      "Flexible foam wedges vs. rigid side pockets, 60-second gap measuring steps, power-seat travel & seatbelt buckle safety checks.",
+    readTime: "8 min read",
+    image: "assets/guide-seat-gap-filler.jpg",
+    imageAlt: "Two-panel view of a matte black slim seat gap filler tucked beside a seatbelt buckle and an organized center console armrest tray"
+  },
+  {
     slug: "guides/cordless-handheld-car-vacuum-buying-guide",
     eyebrow: "Buying Guide · Detailing & Vacuums",
     title: "How to Choose a Cordless Handheld Car Vacuum (Specs That Matter)",
