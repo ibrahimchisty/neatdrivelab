@@ -318,6 +318,16 @@ window.PRODUCTS = [
 
 window.GUIDES = [
   {
+    slug: "guides/cordless-handheld-car-vacuum-buying-guide",
+    eyebrow: "Buying Guide · Detailing & Vacuums",
+    title: "How to Choose a Cordless Handheld Car Vacuum (Specs That Matter)",
+    excerpt:
+      "Cut through inflated Pa suction numbers — compare brushless motors, washable HEPA filters, key nozzles & safe summer lithium battery storage.",
+    readTime: "8 min read",
+    image: "assets/guide-cordless-car-vacuum.jpg",
+    imageAlt: "Sunlit open SUV door showing a matte charcoal cordless handheld car vacuum, slim crevice nozzle, soft brush attachment, and folded sage microfiber cloth on a dark floor mat"
+  },
+  {
     slug: "guides/stop-car-windshield-fogging-inside-guide",
     eyebrow: "Problem Solver · Winter Care",
     title: "How to Stop Car Windshield Fogging Up Inside (Winter & Rain Fixes)",
